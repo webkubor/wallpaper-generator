@@ -20,6 +20,8 @@
 - 2026-11-11 22:16:24 27d70dd [lunove] chore(git): ignore .claude/ worktree 运行时目录
 
 ### 其他（other/merge）
+- 2026-11-29 12:50:42 06fff1c [webkubor] docs: 使用仓内入口说明维护流程
+- 2026-11-27 08:19:11 b0d8cee [webkubor] docs: auto-update CHANGELOG [skip ci]
 - 2026-11-27 16:18:34 d33d8f0 [webkubor] style: 采用深底青柚绿品牌标识
 - 2026-11-25 12:11:30 420ddfe [webkubor] docs: auto-update CHANGELOG [skip ci]
 - 2026-11-21 16:26:29 a049ff6 [webkubor] docs: auto-update CHANGELOG [skip ci]
