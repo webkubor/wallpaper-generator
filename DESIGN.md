@@ -19,7 +19,7 @@
 - `contrast.config.json` 检查 theme.scss 的文字/背景配对；`pnpm contrast:check`。静态检查只提取首次定义，暗色覆盖仍需浏览器验证。
 - agentEyes dev 遥测写入 `log/`，不提交；生产错误尚无本轮新增上报。
 - agentGuard block + designTokens（theme.scss 为 token 文件）；pre-commit 串回全局凭据扫描。生成钩子含本机路径，不入库。local hooksPath 使用主检出 `.git/hooks` 绝对路径，由启动 dev 安装。
-- 修改 UI 前先读本文件，并执行 `cs skill show ui-design`。
+- 修改 UI 前先读本文件。
 
 ## 待确认与遗留
 

@@ -28,4 +28,4 @@ pnpm build     # 构建
 
 ## UI 配套
 
-改 UI 前先读 DESIGN.md 并执行 `cs skill show ui-design`；tokens 真源 `src/styles/theme.scss`。提交前运行 `pnpm contrast:check`。agentGuard(block) 含 designTokens，生成 pre-commit 串回全局凭据扫描；不要跳过门禁。dev 启动安装钩子。
+改 UI 前先读 DESIGN.md；tokens 真源 `src/styles/theme.scss`。提交前运行 `pnpm contrast:check`。agentGuard(block) 含 designTokens，生成 pre-commit 串回全局凭据扫描；不要跳过门禁。dev 启动安装钩子。
