@@ -17,6 +17,12 @@
 ### 修复（fix）
 - 2026-12-05 13:12:32 46f208c [webkubor] fix(ci): release 不再卡在已存在的 v1.1.0
 
+### 移除/重构（remove/chore）
+- 2026-12-05 05:13:54 605b987 [webkubor] chore: release v1.2.0 [skip ci]
+
+### 其他（other/merge）
+- 2026-12-05 05:13:44 fb8f9b8 [webkubor] docs: auto-update CHANGELOG [skip ci]
+
 ## 2026-11
 
 
