@@ -96,7 +96,9 @@ jobs:
         id: detect
         shell: bash
         run: |
-          LAST_TAG=$(git describe --tags --abbrev=0 2>/dev/null || echo "")
+          # 取版本号最高的 tag，而不是 main 上最近可达的：release 提交没进 main 时（2026-08-24 v1.1.0），
+          # describe 只能看到旧 tag，会反复算出已存在的版本号。
+          LAST_TAG=$(git tag --list 'v*' --sort=-v:refname | head -1)
           if [ -z "$LAST_TAG" ]; then
             RANGE="HEAD"
           else
@@ -116,6 +118,12 @@ jobs:
           HAS_FEAT="${{ steps.detect.outputs.has_feat }}"
           HAS_FIX="${{ steps.detect.outputs.has_fix }}"
           CURRENT=$(node -p "require('./package.json').version")
+          LAST_TAG_VERSION="${{ steps.detect.outputs.last_tag }}"
+          LAST_TAG_VERSION="${LAST_TAG_VERSION#v}"
+          # package.json 落后于已发布 tag 时以 tag 为准
+          if [ -n "$LAST_TAG_VERSION" ] && [ "$(printf '%s\n%s\n' "$CURRENT" "$LAST_TAG_VERSION" | sort -V | tail -1)" = "$LAST_TAG_VERSION" ]; then
+            CURRENT="$LAST_TAG_VERSION"
+          fi
           LAST_TAG="${{ steps.detect.outputs.last_tag }}"
           # 若还没有任何 tag：这是首次发布，直接定 v1.0.0
           if [ -z "$LAST_TAG" ]; then
@@ -146,9 +154,14 @@ jobs:
           git config user.name "webkubor"
           git config user.email "webkubor@163.com"
           git add package.json pnpm-lock.yaml 2>/dev/null || true
+          if git rev-parse -q --verify "refs/tags/v$NEXT_VERSION" >/dev/null; then
+            echo "v$NEXT_VERSION 已存在，跳过发布"; exit 0
+          fi
           git commit -m "chore: release v$NEXT_VERSION [skip ci]" || true
-          git push origin HEAD:main || true
+          # changelog job 可能刚推过 main：先 rebase，推送失败就让 job 失败，不再吞掉
+          git pull --rebase origin main
+          git push origin HEAD:main
           git tag "v$NEXT_VERSION"
-          git push origin "v$NEXT_VERSION" || true
+          git push origin "v$NEXT_VERSION"
           NOTES=$(awk '/^## /{c++} c==1{print}' CHANGELOG.md | head -80)
           gh release create "v$NEXT_VERSION" --title "v$NEXT_VERSION" --notes "$NOTES" || true
