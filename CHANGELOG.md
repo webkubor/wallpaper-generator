@@ -11,6 +11,12 @@
 ---
 
 
+## 2026-12
+
+
+### 修复（fix）
+- 2026-12-05 13:12:32 46f208c [webkubor] fix(ci): release 不再卡在已存在的 v1.1.0
+
 ## 2026-11
 
 
@@ -20,6 +26,7 @@
 - 2026-11-11 22:16:24 27d70dd [lunove] chore(git): ignore .claude/ worktree 运行时目录
 
 ### 其他（other/merge）
+- 2026-11-29 04:51:31 e24bd55 [webkubor] docs: auto-update CHANGELOG [skip ci]
 - 2026-11-29 12:50:42 06fff1c [webkubor] docs: 使用仓内入口说明维护流程
 - 2026-11-27 08:19:11 b0d8cee [webkubor] docs: auto-update CHANGELOG [skip ci]
 - 2026-11-27 16:18:34 d33d8f0 [webkubor] style: 采用深底青柚绿品牌标识
