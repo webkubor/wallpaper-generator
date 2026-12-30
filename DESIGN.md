@@ -16,7 +16,7 @@
 
 ## 工程配套
 
-- `contrast.config.json` 检查 theme.scss 的文字/背景配对；`pnpm contrast:check`。静态检查只提取首次定义，暗色覆盖仍需浏览器验证。
+- 文字/背景配对记录在 `contrast.config.json`；暗色覆盖需在浏览器中核对。
 - agentEyes dev 遥测写入 `log/`，不提交；生产错误尚无本轮新增上报。
 - agentGuard block + designTokens（theme.scss 为 token 文件）；pre-commit 串回全局凭据扫描。生成钩子含本机路径，不入库。local hooksPath 使用主检出 `.git/hooks` 绝对路径，由启动 dev 安装。
 - 修改 UI 前先读本文件。

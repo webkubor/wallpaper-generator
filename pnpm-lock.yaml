@@ -45,9 +45,6 @@ importers:
       '@vue/tsconfig':
         specifier: ^0.9.1
         version: 0.9.1(typescript@6.0.3)(vue@3.5.41(typescript@6.0.3))
-      frontend-contrast-guard:
-        specifier: https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869
-        version: https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869
       naive-ui:
         specifier: ^2.44.1
         version: 2.44.1(vue@3.5.41(typescript@6.0.3))
@@ -1607,12 +1604,6 @@ packages:
   foreground-child@3.3.1:
     resolution: {integrity: sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==}
     engines: {node: '>=14'}
-
-  frontend-contrast-guard@https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869:
-    resolution: {tarball: https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869}
-    version: 0.4.0
-    engines: {node: '>=18'}
-    hasBin: true
 
   fs-extra@9.1.0:
     resolution: {integrity: sha512-hcg3ZmepS30/7BSFqRvoo3DOMQu7IjqxO5nCDt+zM9XWjb33Wg7ziNT+Qvqbuc3+gWpzO02JubVyk2G4Zvo1OQ==}
@@ -4224,8 +4215,6 @@ snapshots:
     dependencies:
       cross-spawn: 7.0.6
       signal-exit: 4.1.0
-
-  frontend-contrast-guard@https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869: {}
 
   fs-extra@9.1.0:
     dependencies:

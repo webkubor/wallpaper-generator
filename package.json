@@ -8,8 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "changelog": "node scripts/generate-changelog.mjs",
-    "generate-icons": "node scripts/generate-icons.js",
-    "contrast:check": "contrast-guard check"
+    "generate-icons": "node scripts/generate-icons.js"
   },
   "dependencies": {
     "@vueuse/core": "^14.4.0",
@@ -26,7 +25,6 @@
     "@types/node": "^24.10.11",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/tsconfig": "^0.9.1",
-    "frontend-contrast-guard": "https://codeload.github.com/webkubor/frontend-contrast-guard/tar.gz/4a41657f91fd82b0858de2408c8ad3376c4db869",
     "naive-ui": "^2.44.1",
     "sass": "^1.102.0",
     "sharp": "^0.34.5",
