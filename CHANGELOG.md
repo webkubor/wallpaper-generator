@@ -18,9 +18,13 @@
 - 2026-12-05 13:12:32 46f208c [webkubor] fix(ci): release 不再卡在已存在的 v1.1.0
 
 ### 移除/重构（remove/chore）
+- 2026-12-30 12:21:42 4ea789d [webkubor] chore: remove unavailable contrast guard dependency
+- 2026-12-05 15:11:27 501ca8f [webkubor] chore: release v1.3.0 [skip ci]
 - 2026-12-05 05:13:54 605b987 [webkubor] chore: release v1.2.0 [skip ci]
 
 ### 其他（other/merge）
+- 2026-12-30 11:55:10 5a97eeb [webkubor] 添加壁纸工坊反馈入口
+- 2026-12-05 15:11:17 7542827 [webkubor] docs: auto-update CHANGELOG [skip ci]
 - 2026-12-05 05:13:44 fb8f9b8 [webkubor] docs: auto-update CHANGELOG [skip ci]
 
 ## 2026-11
