@@ -5,6 +5,7 @@
         <div class="creator-info">
           <n-icon :component="Sparkles" class="creator-icon" />
           <span class="creator-text">Created with ❤️ by <span class="highlight">webkubor(司南烛)</span></span>
+          <a href="https://webkubor.online/feedback?project=wallpaper-generator" class="feedback-link">反馈</a>
         </div>
       </div>
       <div class="footer-right">
@@ -69,6 +70,18 @@ import { PhEnvelope as Envelope, PhSparkle as Sparkles } from "@phosphor-icons/v
           font-weight: 600;
           margin-left: 4px;
         }
+      }
+
+      .feedback-link {
+        margin-left: 8px;
+        color: var(--morandi-ink);
+        opacity: 0.6;
+        font-size: 12px;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        transition: opacity 0.2s ease;
+
+        &:hover { opacity: 1; }
       }
     }
   }
@@ -154,7 +167,8 @@ import { PhEnvelope as Envelope, PhSparkle as Sparkles } from "@phosphor-icons/v
 /* 极小屏（<= 480px）适配 */
 @media (max-width: 480px) {
   .footer {
-    display: none; /* 移动端隐藏与操作无关的页脚 */
+    display: block;
+    .social-link.email { display: none; }
   }
 }
 </style>
